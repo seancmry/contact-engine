@@ -1,0 +1,11 @@
+Call: call_016
+Account: byr_0162 (Demo Buyer 0162 GmbH Mooswinkel)
+Date: 2026-08-28
+Type: Customer Success, held by cs_04
+Duration: 24 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Demo CS 2: Sie waren in den letzten Wochen nicht im System. Ist alles in Ordnung?
+[00:15] Ada Demo: Alles in Ordnung. Wir schreiben nur zwei, drei Pakete im Jahr aus, wenn wir ein neues Objekt haben. Das nächste kommt im Dezember.
+[00:59] Demo CS 2: Dann ist wenig Aktivität bei Ihnen normal.
+[01:30] Ada Demo: Ja, völlig normal. Wir sind zufrieden. Wenn Sie mir jeden Monat schreiben, lese ich es ohnehin nicht.

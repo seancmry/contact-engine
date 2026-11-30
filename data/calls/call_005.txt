@@ -1,0 +1,11 @@
+Call: call_005
+Account: byr_0048 (Demo Buyer 0048 GmbH Falkenreed)
+Date: 2026-06-28
+Type: Customer Success, held by cs_03
+Duration: 12 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Ada Fiktiv: Ich bin seit September neuer Leiter Einkauf und habe die Plattform von meinem Vorgänger übernommen.
+[00:23] Demo CS 4: Willkommen. Was ist Ihnen wichtig?
+[01:00] Ada Fiktiv: Ich will verstehen, was wir nutzen und was es kostet. Ein Überblick wäre gut, bevor ich mit der Geschäftsführung spreche.
+[01:16] Demo CS 4: Ich schicke Ihnen eine Zusammenfassung und biete einen Termin an.

@@ -1,0 +1,14 @@
+Call: call_007
+Account: byr_0077 (Demo Buyer 0077 AG Steinhorst)
+Date: 2026-07-07
+Type: Customer Success, held by cs_01
+Duration: 27 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Demo CS 1: Ich sehe, dass Sie länger kein Paket mehr veröffentlicht haben. Gab es einen Grund?
+[00:34] Greta Beispiel: Ja. Das laufende Projekt haben wir über unsere Excel-Vorlagen und per Mail vergeben. Demo Firm
+[01:16] Greta Beispiel: Außerdem testen wir gerade bei zwei Projekten ein anderes Tool, das uns ein Kollege gezeigt hat.
+[01:36] Demo CS 1: Was fehlt Ihnen bei uns?
+[02:08] Greta Beispiel: Der Preisspiegel ist uns bei vielen Positionen zu umständlich. Und der Import aus unserer AVA-Software klappt bei uns nicht sauber.
+[02:29] Demo CS 1: Wenn wir das lösen, würden Sie zurückkommen?
+[03:17] Greta Beispiel: Möglich. Aber in den nächsten Wochen habe ich keine Zeit für Demos. Wenn sich jemand meldet, dann bitte jemand, der die Importprobleme kennt.

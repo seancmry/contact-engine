@@ -1,0 +1,12 @@
+Call: call_026
+Account: byr_0115 (Demo Buyer 0115 GmbH & Co. KG Lindenwehr)
+Date: 2026-10-15
+Type: Customer Success, held by cs_03
+Duration: 15 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Mira Fiktiv: Die Mails von Ihnen kommen bei mir ziemlich oft, und sie sind sehr lang. Ich lese sie ehrlich gesagt nicht mehr bis zum Ende.
+[00:26] Demo CS 4: Danke für die Offenheit. Was wäre besser?
+[01:03] Mira Fiktiv: Einmal im Monat reicht völlig, und bitte kürzer. Die Hinweise zu neuen Funktionen finde ich nützlich. Abmelden will ich mich nicht.
+[01:20] Mira Fiktiv: Meine Angebote bekomme ich ja sowieso per Mail von den Nachunternehmern, das ist okay so.
+[01:38] Demo CS 4: Alles klar, ich gebe weiter: seltener, kürzer, aber weiter dabei.

@@ -1,0 +1,11 @@
+Call: call_030
+Account: byr_0074 (Demo Buyer 0074 AG Kieselberg)
+Date: 2026-10-20
+Type: Customer Success, held by cs_02
+Duration: 14 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Mira Demo: Ich möchte Ihnen das direkt sagen: Bitte nehmen Sie mich aus dem Verteiler für Werbe- und Marketing-Mails. Ich will keine Newsletter und keine Angebote mehr per Mail.
+[00:38] Demo CS 3: Das ist selbstverständlich. Gilt das nur für Sie oder für Ihre Kollegen auch?
+[01:09] Mira Demo: Nur für mich. Wichtige Hinweise zum System und zu laufenden Ausschreibungen bekomme ich weiter, die sind ja keine Werbung.
+[01:45] Demo CS 3: Verstanden. Ich gebe das an unser Marketing weiter, damit es sofort umgesetzt wird.

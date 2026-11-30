@@ -1,0 +1,10 @@
+Call: call_010
+Account: byr_0186 (Demo Buyer 0186 GmbH Graubach)
+Date: 2026-08-06
+Type: Customer Success, held by cs_01
+Duration: 13 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Cora Testperson: Unsere Rechtsabteilung fragt, wo die Daten gespeichert werden und ob es einen Auftragsverarbeitungsvertrag gibt.
+[00:44] Demo CS 1: Ja, den schicke ich Ihnen. Die Daten liegen in Rechenzentren in Deutschland.
+[01:07] Cora Testperson: Bitte alles schriftlich. Und bis das geklärt ist, möchten wir keine Marketing-Mails. Die Rechtsabteilung achtet da sehr darauf.

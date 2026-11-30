@@ -1,0 +1,11 @@
+Call: call_021
+Account: byr_0035 (Demo Buyer 0035 AG Lindenwehr)
+Date: 2026-09-26
+Type: Customer Success, held by cs_03
+Duration: 12 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Demo CS 4: Demo Firmg passiert. Ist das Absicht?
+[00:23] Olga Sandbox: Ja, wir sind im Straßenbau, ab Demo Firm Ende Februar.
+[01:01] Demo CS 4: Soll ich mich dann melden?
+[01:35] Olga Sandbox: Eine Erinnerung Mitte Februar wäre gut. Vorher bitte nicht.

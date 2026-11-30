@@ -1,0 +1,11 @@
+Call: call_022
+Account: byr_0148 (Demo Buyer 0148 GmbH & Co. KG Falkenreed)
+Date: 2026-09-27
+Type: Customer Success, held by cs_01
+Duration: 37 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Dirk Synthetic: Wir wurden zum ersten Oktober von einer größeren Gruppe übernommen. Künftig läuft das über deren Einkauf.
+[00:50] Demo CS 1: Wird die Plattform weiter genutzt?
+[01:27] Dirk Synthetic: Das ist offen. Die Gruppe hat ein eigenes System. Wer bei Ihnen für die Gruppe zuständig ist, weiß ich nicht.
+[02:11] Demo CS 1: Ich frage bei unserem Vertrieb nach, wer das übernimmt.

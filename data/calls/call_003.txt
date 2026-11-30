@@ -1,0 +1,13 @@
+Call: call_003
+Account: byr_0017 (Demo Buyer 0017 AG Steinhorst)
+Date: 2026-06-21
+Type: Customer Success, held by cs_02
+Duration: 27 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Demo CS 3: Heute wollte ich Ihnen zeigen, wie Sie Bieter zu einem Paket einladen und die Angebote vergleichen.
+[00:48] Nils Demo: Gern. Wir haben bisher nur Pakete erstellt, die Angebote kamen noch per Mail.
+[01:14] Demo CS 3: Dann zeige ich Ihnen den Preisspiegel. Hier sehen Sie alle Bieter nebeneinander.
+[02:04] Nils Demo: Das ist übersichtlich. Kann ich den auch nach Excel exportieren? Die Geschäftsführung will das immer als Datei.
+[02:35] Demo CS 3: Ja, oben rechts. Ich schicke Ihnen eine kurze Anleitung.
+[03:03] Nils Demo: Super. Das reicht mir für heute.

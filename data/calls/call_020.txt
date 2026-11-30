@@ -1,0 +1,12 @@
+Call: call_020
+Account: byr_0082 (Demo Buyer 0082 GmbH & Co. KG Mooswinkel)
+Date: 2026-09-22
+Type: Customer Success, held by cs_02
+Duration: 14 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Demo CS 3: Wir sehen, dass Sie seit acht Wochen keine neuen Pakete angelegt haben.
+[00:28] Leo Probe: Wir testen seit dem Sommer ein anderes Portal. Das hat die Ausschreibung für unser Bürogebäude schneller abgewickelt.
+[01:05] Leo Probe: Bei Ihnen dauert die Einladung der Bieter zu lange, und der Support hat bei der letzten Anfrage nicht geantwortet.
+[01:44] Demo CS 3: Das nehme ich ernst. Darf ich Ihnen jemanden aus dem Support nennen?
+[02:01] Leo Probe: Gern. Aber keine Werbung, solange das nicht gelöst ist.

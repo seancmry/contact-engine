@@ -1,0 +1,10 @@
+Call: call_004
+Account: byr_0099 (Demo Buyer 0099 GmbH Birkenholm)
+Date: 2026-06-27
+Type: Customer Success, held by cs_01
+Duration: 24 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Finn Probe: Unser größtes Projekt ist gestoppt, der Bauherr hat Finanzierungsprobleme. Vor dem Frühjahr passiert da nichts.
+[00:27] Demo CS 1: Und die anderen Projekte?
+[00:57] Finn Probe: Laufen, aber alles Wichtige ist ausgeschrieben. Wir melden uns, wenn es weitergeht.

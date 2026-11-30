@@ -1,0 +1,11 @@
+Call: call_014
+Account: byr_0147 (Demo Buyer 0147 GmbH Steinhorst)
+Date: 2026-08-19
+Type: Customer Success, held by cs_02
+Duration: 18 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Demo CS 3: Ich wollte mich bei Julia Hartmann melden.
+[00:15] Nils Testperson: Julia Hartmann hat uns Ende Juli verlassen. Ich kümmere mich jetzt um die Ausschreibungen, habe aber keinen Zugang.
+[01:04] Demo CS 3: Dann richte ich Ihnen einen Administrator-Zugang ein.
+[01:51] Nils Testperson: Gern. Und die alte Adresse von Julia Hartmann wird nicht mehr gelesen.

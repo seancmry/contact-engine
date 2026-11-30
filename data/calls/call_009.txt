@@ -1,0 +1,11 @@
+Call: call_009
+Account: byr_0177 (Demo Buyer 0177 GmbH Steinhorst)
+Date: 2026-07-31
+Type: Customer Success, held by cs_04
+Duration: 15 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Iris Placeholder: Wir haben im September drei Gewerke ausgeschrieben. Demo Firm, bei Trockenbau gar keinen.
+[00:24] Demo CS 2: Haben Sie Nachunternehmer eingeladen, die Sie schon kennen?
+[01:00] Iris Placeholder: Ja, vier. Aber neue Betriebe aus unserer Region finden wir darüber nicht. Auf anderen Portalen kommen mehr Angebote.
+[01:36] Demo CS 2: Dann prüfe ich mit unserem Team, wie wir mehr Betriebe in Ihrer Region auf Ihre Pakete aufmerksam machen.

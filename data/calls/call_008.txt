@@ -1,0 +1,13 @@
+Call: call_008
+Account: byr_0142 (Demo Buyer 0142 GmbH & Co. KG Mooswinkel)
+Date: 2026-07-14
+Type: Customer Success, held by cs_02
+Duration: 32 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Ada Anon: Bevor wir anfangen: Wir bekommen von Ihnen ziemlich viele E-Mails, und die landen bei mehreren Kollegen gleichzeitig. Das nervt.
+[00:40] Demo CS 3: Das nehme ich mit. Was wäre Ihnen lieber?
+[01:01] Ada Anon: Wenn es etwas Wichtiges gibt, soll sich Tim direkt bei mir melden. Keine automatischen Mails an unsere Projektleiter mehr.
+[01:17] Demo CS 3: Das gebe ich an Tim und an unser Marketing weiter.
+[01:58] Ada Anon: Gut. Wir nutzen die Plattform ja weiter, nur die Mails brauchen wir nicht.
+[02:15] Demo CS 3: Alles klar. Ich halte das im Account fest.

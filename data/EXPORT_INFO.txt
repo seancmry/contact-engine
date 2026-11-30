@@ -1,0 +1,7 @@
+Synthetic demo data only. All company and person names are invented (Demo Buyer / Demo Supplier / Demo CS).
+Nothing here is a real customer record.
+Export date: 2026-10-26
+events.csv covers 2026-07-28 to 2026-10-25 (UTC).
+sends.csv covers the 12 months before the export date.
+calls/ holds thirty invented German call excerpts and an index.
+enrichment.csv is optional fake company size / news signals. Buyer accounts are mostly covered; suppliers only partly.

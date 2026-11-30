@@ -1,0 +1,11 @@
+Call: call_001
+Account: byr_0096 (Demo Buyer 0096 GmbH Graubach)
+Date: 2026-06-08
+Type: Customer Success, held by cs_01
+Duration: 34 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Greta Demo: Wir fahren inzwischen fast alles über Platform, über vierzig Pakete dieses Jahr.
+[00:34] Demo CS 1: Gibt es etwas, das Ihnen fehlt?
+[01:01] Greta Demo: Mehr Auswertungen zu Bieterquoten. Wenn Sie neue Funktionen testen, wären wir gern dabei.
+[01:40] Demo CS 1: Ich nehme Sie auf die Liste für Beta-Tests.

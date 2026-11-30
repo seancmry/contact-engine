@@ -1,0 +1,11 @@
+Call: call_006
+Account: byr_0152 (Demo Buyer 0152 AG Mooswinkel)
+Date: 2026-07-04
+Type: Customer Success, held by cs_02
+Duration: 21 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Finn Muster: Bitte nehmen Sie unsere Kollegen aus dem Verteiler. Wenn es Neuigkeiten gibt, schreiben Sie nur mir, und zwar persönlich.
+[00:43] Demo CS 3: Das trage ich ein. Gilt das für alle Standorte?
+[01:28] Finn Muster: Ja, für alle Niederlassungen. Wir verwalten das zentral.
+[01:53] Demo CS 3: Verstanden, ich gebe es ans Marketing weiter.

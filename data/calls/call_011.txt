@@ -1,0 +1,13 @@
+Call: call_011
+Account: byr_0127 (Demo Buyer 0127 GmbH & Co. KG Steinhorst)
+Date: 2026-08-08
+Type: Customer Success, held by cs_01
+Duration: 14 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Demo CS 1: Schön, dass wir uns sprechen. Wie läuft es bei Ihnen mit den Ausschreibungen?
+[00:47] Ben Testperson: Gut. Wir haben im November ein größeres Bürogebäude als Generalunternehmer und schreiben dafür fast alle Gewerke aus.
+[01:16] Ben Testperson: Demo Firmrm einarbeiten.
+[02:02] Demo CS 1: Dann biete ich Ihnen eine Schulung für das neue Team an.
+[02:52] Ben Testperson: Gern, am liebsten Anfang November, bevor die erste Ausschreibung rausgeht. Schicken Sie mir einfach ein paar Terminvorschläge.
+[03:25] Demo CS 1: Mache ich diese Woche.

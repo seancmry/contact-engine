@@ -1,0 +1,13 @@
+Call: call_012
+Account: byr_0075 (Demo Buyer 0075 GmbH Lindenwehr)
+Date: 2026-08-16
+Type: Customer Success, held by cs_01
+Duration: 19 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Demo CS 1: Ich hatte bisher Thomas Krause als Ansprechpartner bei Ihnen. Ist Thomas Krause noch erreichbar?
+[00:28] Greta Placeholder: Nein, Thomas Krause ist seit Juli nicht mehr bei uns. Ich habe die Ausschreibungen übernommen, bin aber noch nicht richtig drin.
+[01:10] Greta Placeholder: Ich weiß auch nicht, ob ich überhaupt einen eigenen Zugang habe. Die Zugangsdaten hatte Thomas Krause allein.
+[01:25] Demo CS 1: Dann tragen wir Sie als Administrator ein. Schicken Sie mir bitte kurz Ihre E-Mail-Adresse.
+[01:53] Greta Placeholder: Mache ich. Und wundern Sie sich nicht, wenn Mails noch an Thomas Krause gehen. Das Postfach wird nicht mehr gelesen.
+[02:40] Demo CS 1: Verstanden, danke für den Hinweis. Ich melde mich diese Woche mit dem Zugang.

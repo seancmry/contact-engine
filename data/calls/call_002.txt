@@ -1,0 +1,11 @@
+Call: call_002
+Account: byr_0007 (Demo Buyer 0007 GmbH & Co. KG Steinhorst)
+Date: 2026-06-12
+Type: Customer Success, held by cs_04
+Duration: 28 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Demo CS 2: Heute zeige ich Ihnen, wie Sie Fristen für Angebote verlängern.
+[00:44] Elena Demo: Gut. Das kam bei uns letzte Woche vor und wir wussten nicht, wie es geht.
+[01:11] Demo CS 2: Hier unter den Paketeinstellungen. Dann bekommen alle Bieter automatisch eine Nachricht.
+[01:53] Elena Demo: Perfekt, das war einfach. Danke.

@@ -1,0 +1,12 @@
+Call: call_027
+Account: byr_0129 (Demo Buyer 0129 GmbH Birkenholm)
+Date: 2026-10-16
+Type: Customer Success, held by cs_04
+Duration: 32 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Ada Synthetic: Unser Vertrag läuft zum Jahresende aus, und die Geschäftsführung hat das Budget gekürzt. Ich muss bis Mitte November eine Empfehlung abgeben.
+[00:25] Demo CS 2: Was würde Ihnen dafür helfen?
+[01:10] Ada Synthetic: Eine Übersicht, was wir im letzten Jahr ausgeschrieben haben und was uns das gebracht hat. In den letzten Wochen war bei uns wenig los, das sieht auf dem Papier nicht gut aus.
+[01:38] Demo CS 2: Ich spreche mit Jan, und wir stellen Ihnen das zusammen.
+[02:03] Ada Synthetic: Gern. Aber bitte keine allgemeinen Marketingmails dazu. Die gehen bei uns in der Geschäftsführung herum, und das macht es nicht besser.

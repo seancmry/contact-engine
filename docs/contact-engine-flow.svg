@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="220" viewBox="0 0 920 220" role="img" aria-labelledby="title desc">
+  <title id="title">Contact engine flow</title>
+  <desc id="desc">Data and settings go through guardrails, then an ordered journey list, then a plan and blocked log. Send stays off.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#14365D"/>
+    </marker>
+  </defs>
+  <rect width="920" height="220" fill="#ffffff"/>
+  <rect x="24" y="56" width="160" height="88" rx="8" fill="#f4f7fa" stroke="#14365D" stroke-width="2"/>
+  <text x="104" y="92" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#14365D">Data + settings</text>
+  <text x="104" y="114" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#334155">CSVs / settings.json</text>
+
+  <line x1="184" y1="100" x2="228" y2="100" stroke="#14365D" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="228" y="56" width="160" height="88" rx="8" fill="#f4f7fa" stroke="#14365D" stroke-width="2"/>
+  <text x="308" y="92" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#14365D">Guardrails</text>
+  <text x="308" y="114" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#334155">Consent / holdout</text>
+  <text x="308" y="132" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#334155">unsub / frequency</text>
+
+  <line x1="388" y1="100" x2="432" y2="100" stroke="#14365D" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="432" y="56" width="180" height="88" rx="8" fill="#f4f7fa" stroke="#14365D" stroke-width="2"/>
+  <text x="522" y="92" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#14365D">Ordered journeys</text>
+  <text x="522" y="114" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#334155">First match wins</text>
+  <text x="522" y="132" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#334155">Who / how personal</text>
+
+  <line x1="612" y1="100" x2="656" y2="100" stroke="#14365D" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="656" y="56" width="240" height="88" rx="8" fill="#e8eef5" stroke="#14365D" stroke-width="2"/>
+  <text x="776" y="92" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#14365D">plan.csv + blocked.log</text>
+  <text x="776" y="114" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#334155">One row per contact</text>
+  <text x="776" y="132" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#334155">send_enabled = false</text>
+
+  <text x="460" y="190" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" fill="#64748b">Lifecycle owns copy - engine owns who / level / why - nothing sends until the switch is on</text>
+</svg>

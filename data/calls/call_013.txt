@@ -1,0 +1,10 @@
+Call: call_013
+Account: byr_0113 (Demo Buyer 0113 AG Sandfurt)
+Date: 2026-08-18
+Type: Customer Success, held by cs_04
+Duration: 18 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Hans Sandbox: Gibt es von Ihnen eine Schulung zur Vergabedokumentation? Unser Team muss das besser nachvollziehen können.
+[00:39] Demo CS 2: Ja, wir bieten im November ein Webinar dazu an.
+[01:20] Hans Sandbox: Das passt. Schicken Sie mir bitte den Termin, dann melde ich drei Kollegen an.

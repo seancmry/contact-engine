@@ -1,0 +1,12 @@
+Call: call_025
+Account: byr_0185 (Demo Buyer 0185 AG Lindenwehr)
+Date: 2026-10-15
+Type: Customer Success, held by cs_04
+Duration: 31 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Leo Muster: Ich muss Ihnen leider sagen, dass wir zum Quartalsende kündigen wollen. Die Geschäftsführung hat entschieden, die Ausschreibungen wieder über Excel laufen zu lassen.
+[00:33] Demo CS 2: Das bedauere ich. Gab es einen konkreten Auslöser?
+[01:11] Leo Muster: Demo FirmPlattform regelmäßig genutzt.
+[01:43] Demo CS 2: Demo Firm, würden Sie dann überlegen?
+[02:02] Leo Muster: Versprechen kann ich nichts. Die Kündigung geht diese Woche schriftlich raus.

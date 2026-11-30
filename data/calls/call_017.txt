@@ -1,0 +1,11 @@
+Call: call_017
+Account: byr_0061 (Demo Buyer 0061 GmbH & Co. KG Altbachtal)
+Date: 2026-09-04
+Type: Customer Success, held by cs_01
+Duration: 35 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Nils Synthetic: Wir sind sehr zufrieden. Die Angebotsvergleiche sparen uns jede Woche mehrere Stunden.
+[00:30] Demo CS 1: Das freut mich. Würden Sie uns anderen Generalunternehmern weiterempfehlen?
+[01:07] Nils Synthetic: Gern. Ich kenne zwei Kollegen aus dem Verband. Schicken Sie mir etwas, das ich weitergeben kann.
+[01:47] Demo CS 1: Ich schicke Ihnen einen Link und eine kurze Beschreibung.

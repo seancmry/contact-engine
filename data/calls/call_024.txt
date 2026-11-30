@@ -1,0 +1,10 @@
+Call: call_024
+Account: byr_0192 (Demo Buyer 0192 GmbH Mooswinkel)
+Date: 2026-10-10
+Type: Customer Success, held by cs_04
+Duration: 20 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Mira Fiktiv: Lukas Krause ist ab nächster Woche für mehrere Monate nicht erreichbar. Ich vertrete sie, bin aber nicht tief in der Plattform drin.
+[00:50] Demo CS 2: Wer ist in der Zeit Ansprechpartner?
+[01:10] Mira Fiktiv: Ich. Aber bitte keine langen Mails. Wir haben im Moment auch nichts auszuschreiben.

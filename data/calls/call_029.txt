@@ -1,0 +1,12 @@
+Call: call_029
+Account: byr_0118 (Demo Buyer 0118 GmbH & Co. KG Falkenreed)
+Date: 2026-10-18
+Type: Customer Success, held by cs_02
+Duration: 36 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Mira Fiktiv: Der Vertrag endet im Januar. Ich brauche bis Anfang Dezember eine Begründung, warum wir ihn verlängern sollen.
+[00:34] Demo CS 3: Welche Zahlen wären hilfreich?
+[00:50] Mira Fiktiv: Wie viele Gewerke wir ausgeschrieben haben und wie viel Zeit wir gespart haben. Der Kollege aus dem Controlling will das sehen.
+[01:15] Demo CS 3: Ich spreche mit Tim, wir schicken Ihnen einen Auszug.
+[01:51] Mira Fiktiv: Aber bitte persönlich, nicht als Newsletter.

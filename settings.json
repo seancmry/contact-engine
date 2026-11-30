@@ -1,0 +1,113 @@
+{
+  "export_date": "2026-10-26",
+  "send_enabled": false,
+  "quiet_days": 45,
+  "soon_days": 14,
+  "lookback_days": 90,
+  "frequency_days": 7,
+  "max_emails_in_window": 2,
+  "block_unsub_or_complaint": true,
+  "contextual_call_facts": {
+    "byr_0096": {
+      "call_id": "call_001",
+      "fact_type": "product_interest",
+      "fact": "Account runs most packages on Platform and asked to join beta tests for bidder-rate analytics.",
+      "confidence": "high",
+      "german_line": "Mehr Auswertungen zu Bieterquoten. Wenn Sie neue Funktionen testen, wären wir gern dabei.",
+      "marketing_ok": true
+    },
+    "byr_0177": {
+      "call_id": "call_009",
+      "fact_type": "thin_bidder_coverage",
+      "fact": "Recent tenders drew one or zero bids on key trades; they already invited known suppliers and still lack new regional bidders.",
+      "confidence": "high",
+      "german_line": "Bei Elektro hatten wir nur einen einzigen Bieter, bei Trockenbau gar keinen.",
+      "marketing_ok": true
+    },
+    "byr_0035": {
+      "call_id": "call_021",
+      "fact_type": "seasonal_pause",
+      "fact": "Road-construction seasonal pause: site quiet from December; tenders resume end of February. They asked for a mid-February reminder and no marketing before then.",
+      "confidence": "high",
+      "german_line": "Eine Erinnerung Mitte Februar wäre gut. Vorher bitte nicht.",
+      "marketing_ok": false
+    }
+  },
+  "spl_journeys": [
+    {
+      "id": "spl_award_value",
+      "process": "spl_award_value",
+      "priority": 1,
+      "level": "segment",
+      "emails_in_7_days": 1,
+      "week4_weight": 3.5
+    },
+    {
+      "id": "spl_bid_in_progress",
+      "process": "spl_bid_finish",
+      "priority": 2,
+      "level": "segment",
+      "emails_in_7_days": 1,
+      "week4_weight": 3.0
+    },
+    {
+      "id": "spl_profile_then_view",
+      "process": "spl_profile_activate",
+      "priority": 3,
+      "level": "segment",
+      "emails_in_7_days": 1,
+      "week4_weight": 2.0
+    },
+    {
+      "id": "spl_quiet_free",
+      "process": "spl_reactivation",
+      "priority": 4,
+      "level": "generic",
+      "emails_in_7_days": 1,
+      "week4_weight": 1.0
+    }
+  ],
+  "transcript_confidence": {
+    "auto_apply_min": 0.85,
+    "human_review_min": 0.5,
+    "label_map": {
+      "high": 0.9,
+      "medium": 0.7,
+      "low": 0.35
+    }
+  },
+  "byr_journeys": [
+    {
+      "id": "byr_created_not_published",
+      "process": "byr_publish_nudge",
+      "priority": 1,
+      "level": "segment",
+      "emails_in_7_days": 1,
+      "week4_weight": 3.0
+    },
+    {
+      "id": "byr_project_ending",
+      "process": "byr_project_ending",
+      "priority": 2,
+      "level": "segment",
+      "emails_in_7_days": 1,
+      "week4_weight": 2.5
+    },
+    {
+      "id": "byr_bids_no_award",
+      "process": "byr_award_followup",
+      "priority": 3,
+      "level": "segment",
+      "emails_in_7_days": 1,
+      "week4_weight": 2.0
+    },
+    {
+      "id": "byr_quiet",
+      "process": "byr_reactivation",
+      "priority": 4,
+      "level": "generic",
+      "emails_in_7_days": 1,
+      "week4_weight": 1.0
+    }
+  ]
+}

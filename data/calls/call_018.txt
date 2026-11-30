@@ -1,0 +1,11 @@
+Call: call_018
+Account: byr_0023 (Demo Buyer 0023 AG Sandfurt)
+Date: 2026-09-11
+Type: Customer Success, held by cs_02
+Duration: 12 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Demo CS 3: Wie sieht Ihre Planung für das nächste Jahr aus?
+[00:25] Greta Probe: Wir übernehmen zum Januar einen Standort in der Nähe und wollen dort auch über die Plattform ausschreiben.
+[01:12] Greta Probe: Das sind etwa acht neue Nutzer. Gibt es dafür eine Staffel?
+[02:01] Demo CS 3: Ich lasse Ihnen ein Angebot und Schulungstermine zukommen.

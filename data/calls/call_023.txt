@@ -1,0 +1,15 @@
+Call: call_023
+Account: byr_0070 (Demo Buyer 0070 GmbH & Co. KG Nordhafen)
+Date: 2026-09-28
+Type: Customer Success, held by cs_04
+Duration: 36 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Demo CS 2: Hallo Jürgen, danke, dass Sie sich Zeit nehmen. Mir ist aufgefallen, dass Demo Firmochen kaum noch im System war. Ist bei Ihnen alles in Ordnung?
+[00:30] Ben Sandbox: Ja, alles gut. Das ist bei uns jedes Jahr so. Wir sind ein kleiner Betrieb, die Außenarbeiten laufen bis in den November, danach ist Winterpause.
+[01:18] Ben Sandbox: Ausgeschrieben wird bei uns vor allem im Februar und März für die neue Saison. Davor machen wir im System so gut wie nichts.
+[01:49] Demo CS 2: Das heißt, im Frühjahr geht es wieder los?
+[02:39] Ben Sandbox: Genau. Letztes Jahr haben wir im März vier Pakete veröffentlicht, dieses Jahr wird es ähnlich.
+[03:28] Demo CS 2: Brauchen Sie bis dahin etwas von uns?
+[04:14] Ben Sandbox: Nein. Vielleicht eine kurze Erinnerung Anfang Februar, dann haben wir es wieder auf dem Schirm.
+[04:30] Demo CS 2: Notiere ich mir. Vielen Dank, Jürgen.

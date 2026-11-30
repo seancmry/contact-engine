@@ -1,0 +1,10 @@
+Call: call_015
+Account: byr_0103 (Demo Buyer 0103 GmbH & Co. KG Sandfurt)
+Date: 2026-08-26
+Type: Customer Success, held by cs_03
+Duration: 25 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Demo CS 4: Es ist wenig los bei Ihnen auf der Plattform. Alles gut?
+[00:43] Ada Anon: Ja, wir sind eine kleine Firma und schreiben nur aus, wenn wir einen größeren Auftrag haben. Das ist selten.
+[01:27] Ada Anon: Wir sind zufrieden, wenn es dann schnell geht. Mehr brauche ich nicht.

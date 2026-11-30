@@ -1,0 +1,13 @@
+Call: call_019
+Account: byr_0094 (Demo Buyer 0094 GmbH & Co. KG Kieselberg)
+Date: 2026-09-17
+Type: Customer Success, held by cs_03
+Duration: 23 min (excerpt)
+Language: German. Automatic transcript, lightly cleaned.
+------------------------------------------------------------
+[00:00] Demo CS 4: Wie sieht es bei Ihnen mit der Verlängerung aus?
+[00:27] Nils Testperson: Ehrlich gesagt ist uns der Preis für die Zahl der Ausschreibungen zu hoch. Wir hatten dieses Jahr nur vier Projekte.
+[01:07] Demo CS 4: Könnten Sie sich ein kleineres Paket vorstellen?
+[01:54] Nils Testperson: Ja, wenn es das gibt. Wir brauchen eigentlich nur den Angebotsvergleich und die Bieterverwaltung.
+[02:39] Nils Testperson: Aber bitte kein Angebot per Newsletter. Ich möchte mit jemandem aus dem Vertrieb sprechen.
+[03:02] Demo CS 4: Ich bitte Laura, sich bei Ihnen zu melden.
