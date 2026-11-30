@@ -183,7 +183,7 @@ def _ids(users: set[str]) -> str:
     return shown if extra <= 0 else f"{shown} +{extra}"
 
 
-def _walk_sc(store: Store, account_id: str, calls: list[dict]) -> None:
+def _walk_supplier(store: Store, account_id: str, calls: list[dict]) -> None:
     # Same order as match_supplier. Stop at the first true story. Earlier false checks did run.
     for journey in _journey_defs(store, "supplier"):
         jid = journey["id"]
@@ -214,7 +214,7 @@ def _walk_sc(store: Store, account_id: str, calls: list[dict]) -> None:
                 return
 
 
-def _walk_gc(store: Store, account_id: str, calls: list[dict]) -> None:
+def _walk_buyer(store: Store, account_id: str, calls: list[dict]) -> None:
     # Same order as match_buyer. Stop at the first true story.
     for journey in _journey_defs(store, "buyer"):
         jid = journey["id"]
@@ -253,10 +253,10 @@ def _calls(store, contact, account, match, chosen, guard, call_wait, decision) -
         _log(calls, "match_supplier", "not scored · plan is not free")
     elif segment == "supplier":
         _log(calls, "match_supplier", "called")
-        _walk_sc(store, account["account_id"], calls)
+        _walk_supplier(store, account["account_id"], calls)
     else:
         _log(calls, "match_buyer", "called")
-        _walk_gc(store, account["account_id"], calls)
+        _walk_buyer(store, account["account_id"], calls)
         if match is not None:
             _log(calls, "pick_buyer_recipients", f"{len(chosen)} chosen")
 
