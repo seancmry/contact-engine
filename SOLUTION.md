@@ -2,7 +2,8 @@
 
 **Author:** Sean Murray  
 **Stack:** plain Python 3, standard library  
-**AI assist:** Cursor for scaffolding the runner and drafting this write-up. Journeys, thresholds, the Buyer contact rule, and the three call facts were chosen from the extract. Guardrail counts and sample `plan.csv` rows were checked by hand after each run.
+
+Journeys, thresholds, the Buyer contact rule, and the three call facts come from the sample extract. Guardrail counts and sample `plan.csv` rows were checked by hand after each run.
 
 Five parts, in this order. A thin version that runs beats a big one that does not.
 
